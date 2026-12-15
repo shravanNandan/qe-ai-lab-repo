@@ -4,3 +4,6 @@ playwright-report/
 playwright/.cache/
 *.log
 test-result.json
+.playwright-mcp/
+lab-evidence/
+~$*
